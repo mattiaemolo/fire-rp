@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="Fire RP — Store and Chat for a FiveM Community banner" width="100%">
-</p>
-
 # Fire RP — Store and Chat for a FiveM Community
 
 Product store, Stripe and PayPal checkout, Discord login and live community chat.
@@ -30,10 +26,6 @@ The chat runs on Socket.io, with rooms, a rate limit, message filtering and a de
 
 - Languages: TypeScript, CSS
 - Tools: Next.js 14, React 18, Express 4, Prisma, MongoDB, Socket.io, Stripe, PayPal, Zustand, Tailwind CSS
-
-## Previews
-
-![Fire RP preview](previews/cover.webp)
 
 ## Notes
 
